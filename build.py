@@ -10,7 +10,7 @@ def build():
     output.mkdir(exist_ok=True)
     page = (root / 'index.html').read_text(encoding='utf-8')
     styles = ('styles.css', 'responsive.css')
-    scripts = ('case.js', 'engine.js', 'app.js')
+    scripts = ('case.js', 'case-library.js', 'engine.js', 'app.js')
     assets = {'courtroom.jpeg':'image/jpeg', 'evidence/judgment-excerpt.png':'image/png', 'evidence/cup-news.jpg':'image/jpeg'}
     for filename in styles:
         contents = (root / filename).read_text(encoding='utf-8')
@@ -27,6 +27,8 @@ def build():
         page = page.replace(f'src="{filename}"',f'src="{data_url}"').replace(f"src:'{filename}'",f"src:'{data_url}'")
     standalone = output / '知识产权法模拟法庭.html'
     standalone.write_text(page,encoding='utf-8')
+    with ZipFile(output / '知识产权法模拟法庭-网站发布包.zip','w',compression=ZIP_DEFLATED) as archive:
+        archive.write(standalone,arcname='index.html')
     archive_path = output / '知识产权法模拟法庭-完整源码.zip'
     files = ['index.html', *styles, *scripts, *assets, 'evidence/SOURCES.md', 'serve.py', 'README.md', 'build.py']
     with ZipFile(archive_path,'w',compression=ZIP_DEFLATED) as archive:
