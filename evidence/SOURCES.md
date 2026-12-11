@@ -1,5 +1,20 @@
 # 案例公开材料索引
 
+## 案例库封面（不新增证物）
+
+- **商标**：复用下文 E02 的 `cup-news.jpg`，整张显示，保留品牌文字及右下角的原刊水印。它是报道配图，不是公证封存物。
+- **著作权**：`covers/film-slate.webp` 来自 [A Traditional Wooden Slate Clapperboard](https://commons.wikimedia.org/wiki/File:A_Traditional_Wooden_Slate_Clapperboard.jpg)，David L. Spahr（Modadiru）摄，[CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)。本地仅转为 WebP，仍按同一许可提供。照片是另一部作品《Wonderland》的场记板，与涉案剧组无关。
+- **专利**：`covers/wiper-fig2.webp` 是下文 P02 原页图2的局部，无损转为 WebP，未重绘。材料卡保留完整授权公告页。
+- **不正当竞争**：`covers/red-can.webp` 来自 [JDB Wanglaoji](https://commons.wikimedia.org/wiki/File:JDB_Wanglaoji.jpg)，Tomchen1989 摄于 2012-06-26，以 [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) 授权。本地等比缩小并转为 WebP；仅为包装题材配图，不代表卷中实物。
+
+视频所用照片、专利附图和案例集节选另见 `films/CREDITS.md`。
+
+## 阅卷第二页的图片
+
+E01、E02 使用下列判决局部和报道照片；P01 使用 CN1982128B 第2页权利要求书页首，P02 以图2局部作缩略图，详情保留第9页完整附图。J02、J03 与 H02、H03 的配图分别节选自案例集印刷页 226、227、231、231，不是剧本、审剧合同或诉状原件。
+
+案例集节选：© 世界知识产权组织、中华人民共和国最高人民法院，2019，取自[《世界知识产权组织知识产权典型案例集：中华人民共和国卷（2011–2018）》](https://www.wipo.int/edocs/pubdocs/en/wipo_pub_1065.pdf)，按 [CC BY 3.0 IGO](https://creativecommons.org/licenses/by/3.0/igo/) 使用；仅裁剪、缩放。产权组织和最高人民法院不对原内容的转换或翻译负责。
+
 ## LV 诉茉莉奶白：图片及出处
 
 苏州市中级人民法院一审，（2025）苏05民初617号。核对日期：2026-12-11。E01—E06是课堂阅读编号，不是正式卷宗编号。未取得完整法院卷宗，未补画图样、补写证词或制作公证书。本版只讨论一审，不报告未经核对的二审进展。
@@ -23,6 +38,12 @@
 
 - [北京高院终审判决原文（WIPO Lex 收录）](https://www.wipo.int/wipolex/zh/text/578677)：J01 定位“情节1、偷龙转凤”；J02 定位“对于人物关系和人物设置”；J03 定位三方审剧协议（2013年1月8日）和出品署名；J04 对照文末主文与关于共同侵权的二审论证。J01—J04 是同一份文书的四个阅读位置，不是四份独立证据。
 - [国家版权局：2010年著作权法](https://www.ncac.gov.cn/xxfb/flfg/flfg_532/201004/t20100415_50529.html)。本地提供短摘和教学索引，未复制剧本、片段或合同影印件。
+
+## 瓦莱奥雨刮器发明专利案
+
+- [专利授权公告 CN1982128B（PDF）](https://patentimages.storage.googleapis.com/90/67/85/3c083c962f97e2/CN1982128B.pdf)：P01 对照第2页的权利要求1；P02 为第9页（说明书附图第2/3页）的完整栅格化原页，含图2、4、5。离线文件 `valeo-patent-figures.png`，1060 × 1500，SHA-256：`60e5a9fde0670835781a2d0ef7f146a4dc65c7367127bfa5350ee5b6ff29bfdd`。未重绘、补线或将其作为被诉产品照片。
+- [最高人民法院知识产权法庭：二审判决全文](https://ipc.court.gov.cn/zh-cn/news/view-357.html)及[指导案例115号](https://www.court.gov.cn/fabu/xiangqing/216771.html)：P03 到裁判理由中检索“金属销孔”，核对专利特征与被诉产品的对应关系；P04 对读先行判决、行为保全与判决主文。本案号仅涉及对先行判决的上诉，不是赔偿数额判决。
+- [专利法（2008年修正）](https://www.cnipa.gov.cn/art/2015/9/2/art_2310_155199.html)第59条第1款及[最高法专利司法解释（二）](https://www.court.gov.cn/fabu/xiangqing/18482.html)第8条，按裁判时文本阅读。
 
 ## 王老吉与加多宝红罐凉茶案
 

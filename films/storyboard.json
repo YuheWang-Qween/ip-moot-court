@@ -1,0 +1,41 @@
+{
+  "lv-molly": {
+    "type": "商标", "series": "01", "headline": "一枚四瓣花，\n会是联名吗？",
+    "lead": "一枚印在茶杯上的四瓣花，会让你以为这是一款联名饮品吗？",
+    "shots": [
+      {"file":"films/stills/molly-cup.webp","style":"photo","crop":[0,0.18,0.83,0.80],"label":"茶杯实拍 · 2025","detail":"茶杯上的花形与品牌文字","credit":"Pythoff · CC0"},
+      {"file":"films/stills/molly-cup.webp","style":"photo","crop":[0.02,0.28,0.65,0.79],"focusY":0.88,"label":"观察杯身","detail":"先读文字，再看下方的四瓣花","credit":"Pythoff · CC0"},
+      {"file":"films/stills/molly-shop.webp","style":"photo","label":"品牌门店 · 深圳皇庭广场 · 2024","detail":"2024.07　苏州 · 到店购买\n2025.01　上海 · 下单取货","credit":"KAGYAMIUW Hangmaou · CC0"},
+      {"file":"films/stills/molly-cup.webp","style":"photo","crop":[0.06,0.49,0.61,0.81],"label":"杯身细节","detail":"图形指向品牌，还是普通装饰？","credit":"Pythoff · CC0"}
+    ]
+  },
+  "qiongyao": {
+    "type": "著作权", "series": "02", "headline": "同样写换子，\n差别在哪里？",
+    "lead": "两个故事都写换子。区分借用题材和借用表达，应该从哪个细节读起？",
+    "shots": [
+      {"file":"films/stills/qiongyao.webp","style":"photo","label":"作家琼瑶 · 2019","detail":"琼瑶（陈喆）","credit":"高雄市政府 · 政府资料开放授权条款 1.0"},
+      {"file":"films/stills/q-story.webp","style":"paper","label":"案例集 · 第 227 页","detail":"《梅花烙》：剧本与小说的创作时间","credit":"© WIPO／最高人民法院 2019 · CC BY 3.0 IGO · 节选"},
+      {"file":"films/stills/q-case.webp","style":"paper","label":"案例集 · 第 226 页","detail":"除了台词，人物怎样相遇也值得比较","credit":"© WIPO／最高人民法院 2019 · CC BY 3.0 IGO · 节选"},
+      {"file":"films/stills/q-writing.webp","style":"paper","label":"案例集 · 第 227 页","detail":"《宫锁连城》：编剧、首播与出品署名","credit":"© WIPO／最高人民法院 2019 · CC BY 3.0 IGO · 节选"}
+    ]
+  },
+  "valeo-wiper": {
+    "type": "专利", "series": "03", "headline": "安全搭扣怎样锁紧？",
+    "shots": [
+      {"file":"covers/wiper-fig2.webp","style":"plate","panels":[{"crop":[0.26,0.14,0.95,0.8],"marks":[[0.797,0.439,0.868,0.505]]}],"label":"图 2 · 雨刮器连接件","detail":"74  /  安全搭扣","credit":"CN1982128B · 说明书附图","narration":"看这支雨刮器的连接件。图二里，标号七十四指的就是安全搭扣。"},
+      {"file":"evidence/valeo-patent-figures.png","style":"plate","panels":[{"crop":[0.175,0.442,0.538,0.588],"marks":[[0.374,0.532,0.409,0.554]]}],"label":"图 4 · 打开位置","detail":"60  /  锁定元件","credit":"CN1982128B · 说明书附图","narration":"先看图四，搭扣处于打开位置。找到标号六十，这是锁定元件。"},
+      {"file":"evidence/valeo-patent-figures.png","style":"plate","panels":[{"crop":[0.54,0.523,0.848,0.7],"marks":[[0.789,0.604,0.829,0.627],[0.712,0.623,0.749,0.649]]}],"label":"图 5 · 关闭位置","detail":"74 与 60 的相对位置","credit":"CN1982128B · 说明书附图","narration":"再看图五。搭扣关闭后，面对着锁定元件，阻止它发生弹性变形。"},
+      {"file":"evidence/valeo-patent-figures.png","style":"plate","panels":[{"crop":[0.175,0.442,0.538,0.588],"label":"图 4 · 打开"},{"crop":[0.54,0.523,0.848,0.7],"label":"图 5 · 关闭"}],"label":"搭扣开合对照","detail":"比对问题  /  盖体还是孔壁凸起？","credit":"CN1982128B · 说明书附图","narration":"回到本案，被诉产品的盖体和孔壁上的凸起，哪个才对应这个搭扣？带着这个问题去读勘验记录。"}
+    ]
+  },
+  "red-can": {
+    "type": "不正当竞争", "series": "04", "headline": "消费者认出的，\n是哪一只红罐？",
+    "lead": "遮住品牌名字，只留下颜色和排版，你还能认出这罐凉茶吗？",
+    "shots": [
+      {"file":"covers/red-can.webp","style":"photo","label":"红罐实拍 · 2012","detail":"红色罐体与竖排黄色文字","credit":"Tomchen1989 · CC BY 3.0"},
+      {"file":"covers/red-can.webp","style":"photo","crop":[0.17,0.09,0.84,0.77],"label":"罐身细节","detail":"罐身上的品牌文字、底色和排列","credit":"Tomchen1989 · CC BY 3.0"},
+      {"file":"films/stills/red-dispute.webp","style":"paper","label":"案例集 · 第 231 页","detail":"双方分别就红罐包装提出主张","credit":"© WIPO／最高人民法院 2019 · CC BY 3.0 IGO · 节选"},
+      {"file":"films/stills/red-positions.webp","style":"paper","label":"案例集 · 第 231 页","detail":"区分商标许可和包装装潢的权益","credit":"© WIPO／最高人民法院 2019 · CC BY 3.0 IGO · 节选"}
+    ]
+  }
+}
