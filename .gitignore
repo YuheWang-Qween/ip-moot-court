@@ -1,0 +1,12 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.env
+.env.*
+/case-intro.mp4
+/harbor.svg
+/make_film.py
+/dist/*
+!/dist/知识产权法模拟法庭.html
+!/dist/知识产权法模拟法庭-网站发布包.zip
+!/dist/知识产权法模拟法庭-完整源码.zip
